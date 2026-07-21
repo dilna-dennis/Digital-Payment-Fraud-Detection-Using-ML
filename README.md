@@ -1,4 +1,4 @@
-# Digital-Payment-Fraud-Detection-Using-ML
+# Digital Payment Fraud Detection Using Machine Learning
 
 Digital Payment Fraud Detection Using ML is a Machine Learning project designed to identify fraudulent and legitimate digital payment transactions based on transaction-related information. The project focuses on analyzing different transaction features such as transaction amount, payment mode, transaction type, device type, device location, account age, login attempts, and IP risk score to predict whether a transaction is fraudulent. The main aim of the project is to improve the security and reliability of digital payment systems through intelligent fraud detection techniques.
 
